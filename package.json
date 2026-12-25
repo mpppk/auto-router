@@ -20,7 +20,7 @@
 		"smoke": "bun scripts/smoke.ts"
 	},
 	"dependencies": {
-		"hono": "^4.13.8"
+		"hono": "^5.0.0"
 	},
 	"devDependencies": {
 		"@anthropic-ai/sdk": "^0.128.0",
